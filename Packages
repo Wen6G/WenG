@@ -30,6 +30,22 @@ MD5sum: 724595bc81afeda05e221bc8d29b0c72
 SHA1: eb65d4d78ba155de4ab3240220508aee5fa97bf0
 SHA256: c02987fca4a227670ee49455ce86c4e03fac8671ba57ae56e597d657237f7655
 
+Package: com.charlieleung.trollopenjb
+Name: TrollOpen
+Description: TrollOpen 的越狱版本，支持 ios16 及以上，免费公开版，无后续更新，不需要反馈 bug。QQ 群：1094778353，后续付费更新联系群主或群管理。小黑子闭嘴吧，看看什么是最强分屏！
+Maintainer: Charlie Leung
+Author: Charlie Leung
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64
+Version: 1.3.7
+Installed-Size: 4460
+Filename: debs/TrollOpen公开免费版.deb
+Size: 1120986
+MD5sum: bbbdb6017aacd593db9d24e67b28c150
+SHA1: 59597a64a515e0538e04d541ab2d09611aa81d29
+SHA256: ae268d4d6dca90ab42863617aa8ac1a06a0893a6ff0864af1c3f593498a90943
+
 Package: com.weng.qq
 Name: QQ助手
 Version: 0.1
