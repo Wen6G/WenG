@@ -30,3 +30,18 @@ MD5sum: 724595bc81afeda05e221bc8d29b0c72
 SHA1: eb65d4d78ba155de4ab3240220508aee5fa97bf0
 SHA256: c02987fca4a227670ee49455ce86c4e03fac8671ba57ae56e597d657237f7655
 
+Package: com.weng.qq
+Name: QQ助手
+Version: 0.1
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: WenG
+Author: WenG
+Description: QQ助手主程序 复读功能需安装QQ复读按钮
+Depends: ellekit
+Filename: debs/com.weng.qq_0.1_section-fixed.deb
+Size: 106688
+MD5sum: 86a2d94578dea376fe9148626e0ea529
+SHA1: b13bc45ad5d43fd0065510ab3f126ba21100bf94
+SHA256: 7b0022b0340d8423d1e3a92f53a2c20dc52e3b827ebd46ac6d19eca439ce16d8
+
