@@ -7,14 +7,14 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: wen6g APT Repository
 NotAutomatic: No
-Date: Thu, 24 Dec 2026 01:56:47 +0800
+Date: Thu, 24 Dec 2026 02:19:56 +0800
 
 MD5Sum:
- 570b2e4d27a00f05dd765599b0dc24d3 1439 Packages
- c2436cfa17392224b6d2932053c25c22 854 Packages.gz
+ 427b9d6f8333b15940ba538534850324 2162 Packages
+ f7b4bf74a5c384037c14ee9573f4445d 1243 Packages.gz
 SHA1:
- f8199aa45b6deafdec1c7a4febbe7dde3d5c6935 1439 Packages
- c86042565f95e55a94787ffee0e5a53625068a15 854 Packages.gz
+ c01a25f8dfa156e2c0b9fac63b185a30f6ee3ecd 2162 Packages
+ 9a2f06442b035d1e59110330f687ae561ed25589 1243 Packages.gz
 SHA256:
- cdfdb1dac9b6ac1134a226ccdc79b12ba357dd18553099a84dd5be1d2fdaef7c 1439 Packages
- c5e72430c8d4efc77963c6ad92aefab90d016e99f4a8a69aba0e12952ce1523d 854 Packages.gz
+ 77827cf2574c1c2de8cf3687a2ba9835208df1ccbaa82ec9331edd76a95d0447 2162 Packages
+ 51f4a1e0e228666c8bf55fb447e3e6aea660eda9bd069e244fa31c0a02500bb5 1243 Packages.gz
