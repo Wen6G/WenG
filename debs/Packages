@@ -1,7 +1,7 @@
 Package: 隐藏灵动岛黑块
 Version: 0.0.1
 Architecture: iphoneos-arm64e
-Filename: debs/控制中心放大镜.deb
-Size: 40110
-SHA256: a4c7fbf06af6820733cf9dd09cc40c3a8d60326cf4da0703d34ea236763000fe
+Filename: debs/全局开关.deb
+Size: 33708
+SHA256: 40b431ec18931bd74a5fadafd61aaf7a1fba053a0ccaa670a82040744d7820c5
 
