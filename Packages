@@ -1,3 +1,19 @@
+Package: com.binglan.ccperspective
+Name: CCPerspective(Rootless)
+Description: 控制中心放大镜模块，禁止用来看批。
+Maintainer: Binglan
+Author: Binglan
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 348
+Filename: debs/控制中心放大镜.deb
+Size: 40110
+MD5sum: d280b61c4bca70caa372de280f80d851
+SHA1: 3e7742982c7e339db72706dcfb4dad6c01db5ceb
+SHA256: a4c7fbf06af6820733cf9dd09cc40c3a8d60326cf4da0703d34ea236763000fe
+
 Package: com.binglan.kongzhidiy
 Name: CCPrimeX
 Section: Tweaks
