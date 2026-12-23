@@ -39,7 +39,7 @@ Maintainer: WenG
 Author: WenG
 Description: QQ助手主程序 复读功能需安装QQ复读按钮
 Depends: ellekit
-Filename: debs/com.weng.qq_0.1_section-fixed.deb
+Filename: debs/com.weng.qq_0.1_iphoneos-arm64e.deb
 Size: 106688
 MD5sum: 86a2d94578dea376fe9148626e0ea529
 SHA1: b13bc45ad5d43fd0065510ab3f126ba21100bf94
